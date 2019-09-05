@@ -11,12 +11,17 @@ Al ver las distintas instituciones y agrupaciones que dan animales en adopción,
 ## Documentación
 ### Documento de vision
 
-ver documento de visión
+[Ver documento de visión](https://github.com/alejandrorossi/H4P-central/wiki/Documento-de-visi%C3%B3n)
 
 ### Documento de arquitectura
 
-ver documento de arquitectura
+[Ver documento de arquitectura](https://github.com/alejandrorossi/H4P-central/wiki/Documento-de-Arquitectura)
 
 ### Preparación de entorno para el desarrollo
 
-ver guía de instalación de entorno
+[Ver documento de preparación de entorno](https://github.com/alejandrorossi/H4P-central/wiki/Documento-de-instalacion-de-ambiente)
+
+
+### Prueba de concepto
+
+[Prueba de concepto](https://github.com/alejandrorossi/H4P-central/wiki/Prueba-de-Concepto)

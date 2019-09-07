@@ -20,7 +20,8 @@
 
 ###  Backend
 
-* instalar nodejs (obviar el paso si ya se ha hecho en los pasos anteriores de frontend)
+* clonar el repositorio https://github.com/alejandrorossi/H4P-backend.git
+* instalar nodejs (obviar el paso si ya se ha hecho en los pasos anteriores de la sección de frontend)
 * con una consola posicionarse sobre la carpeta root del proyecto
 * instalar mongoDB community edition
 * ejecutar `npm install`

@@ -1,7 +1,7 @@
 # Hero for Pets - H4P
 ## Descripción general del proyecto
-### ¿Que es Hero for Pets?
-Hero for pets es una aplicación web orientada facilitar para la adpción de mascotas, pero también sirve de plataforma de control para refugios.
+### ¿Qué es Hero for Pets?
+Hero for pets es una aplicación web orientada para facilitar la adopción de mascotas, pero también sirve de plataforma de control para refugios.
 Es decir que los refugios al ingresar a dicha web, pueden utilizarla como software con el cual llevar un seguimiento mas ágil de las mascotas rescatadas dadas en adopción, manteniendo toda la información referida a las adopciones de manera ordenada y centralizada.
 
 ###  Motivación

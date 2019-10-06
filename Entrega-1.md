@@ -11,5 +11,5 @@ Cuando el usuario se loguea, la pantalla principal lista las publicaciones reali
 Esta opción direcciona a una pantalla donde completando un formulario el usuario puede dar de alta una mascota en la aplicación y a la vez crear una publicación, se piden los siguientes datos: nombre de mascota, especie, descripción, edad (en años o meses), marcar la publicación como pública o privada, cargar imágenes.
 
 ## Administración (solo frontend):
-Esta opción nos muestra una pantalla en la cual se listan las solicitudes de adopción que se hayan realizado sobre las publicaciones del usuario. También ofrece un listado **Mis publicaciones**, donde se las puede eliminar/editar, y además filtrarlas por distintos criterios.
+Esta opción nos muestra una pantalla en la cual se listan las **Solicitudes** de adopción que se hayan realizado sobre las publicaciones del usuario. También ofrece un listado **Mis publicaciones**, donde se las puede eliminar/editar, y además filtrarlas por distintos criterios.
 

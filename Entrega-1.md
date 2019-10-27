@@ -14,7 +14,7 @@ El usuario puede iniciar sesión en la aplicación ingresando su nombre de usuar
 ## - Pantalla principal:
 Cuando el usuario se loguea, la pantalla principal lista las publicaciones realizadas por otros usuarios. 
 ### Publicación:
-En la publicación se muestran diversos datos de la mascota comprometida, ademas de quien la creó. Otro usuario se puede postular como adoptante de la mascota.
+El usuario en la publicación puede ver diversos datos de la mascota comprometida, ademas de quien la creó. El usuario se puede postular como adoptante de la mascota publicada por otro usuario.
 
 ## - Nueva mascota (solo frontend):
 El usuario con esta opción puede dar de alta una mascota en la aplicación y a la vez crear una publicación, se piden los siguientes datos: nombre de mascota, especie, descripción, edad (en años o meses), marcar la publicación como pública o privada, cargar imágenes.

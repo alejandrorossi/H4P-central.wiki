@@ -12,7 +12,7 @@ El usuario puede registrarse en la aplicación completando un formulario con dat
 El usuario puede iniciar sesión en la aplicación ingresando su nombre de usuario/e-mail y contraseña.
 
 ## - Pantalla principal:
-Cuando el usuario se loguea, la pantalla principal lista las publicaciones realizadas por otros usuarios. 
+El usuario cuando se loguea en la pantalla principal puede ver una lista las publicaciones realizadas en la aplicación.
 ### Publicación:
 El usuario en la publicación puede ver diversos datos de la mascota comprometida, ademas de quien la creó. El usuario se puede postular como adoptante de la mascota publicada por otro usuario.
 

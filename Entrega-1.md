@@ -20,4 +20,4 @@ El usuario en la publicación puede ver diversos datos de la mascota comprometid
 El usuario con esta opción puede dar de alta una mascota en la aplicación y a la vez crear una publicación, se piden los siguientes datos: nombre de mascota, especie, descripción, edad (en años o meses), marcar la publicación como pública o privada, cargar imágenes.
 
 ## - Administración (solo frontend):
-El usuario con esta opción puede ver una lista de las **Solicitudes** de adopción que se hayan realizado sobre sus publicaciones. También ofrece un listado **Mis publicaciones**, donde se las puede filtrar y realizar acciones varias.
+El usuario con esta opción puede ver una lista de las Solicitudes de adopción que se hayan realizado sobre sus publicaciones. También ofrece un listado Mis publicaciones, donde se las puede filtrar y realizar acciones varias.

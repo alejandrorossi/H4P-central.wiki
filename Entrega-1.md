@@ -4,7 +4,8 @@
 ![grafico](https://github.com/alejandrorossi/H4P-central/blob/master/assets/Diagrama%20-%20casos%20de%20uso%20-%20E1.png?raw=true)
 
 ## Casos de uso
-## Registro de usuarios:
+
+## - Registro de usuarios:
 El usuario puede registrarse en la aplicación completando un formulario con datos basicos: nombre apellido, nombre de usuario, edad, e-mail y contraseña.
 
 ## - Inicio de sesión (login):

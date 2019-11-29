@@ -1,7 +1,7 @@
 # Entrega 4
 ## Diagrama de casos de uso
 
-![diagrama]()
+![diagrama](https://github.com/alejandrorossi/H4P-central/blob/master/assets/Diagrama%20-%20casos%20de%20uso%20-%20E4.png?raw=true)
 
 ## Casos de uso
 ## - Pantalla principal:
